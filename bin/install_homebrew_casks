@@ -26,7 +26,6 @@ brew install --cask istat-menus
 brew install --cask mitmproxy
 brew install --cask mullvad-vpn
 brew install --cask netnewswire
-brew install --cask ngrok
 brew install --cask numi
 brew install --cask obsidian
 brew install --cask orbstack
@@ -34,7 +33,6 @@ brew install --cask orion
 brew install --cask pgadmin4
 brew install --cask pixelsnap
 brew install --cask rapidapi
-brew install --cask raspberry-pi-imager
 brew install --cask resolutionator
 brew install --cask retrobatch
 brew install --cask revpdf-editor
