@@ -12,6 +12,9 @@ IFS=$'\n\t'
 export HOMEBREW_CURL_RETRIES=3
 
 # Applications
+export CHEST_APP_NAME="Chest.app"
+export CHEST_APP_URL="https://files.boringbar.app/chest/Chest-0.2.7.zip"
+
 export DOCKER_APP_NAME="Docker.app"
 export DOCKER_APP_URL="https://desktop.docker.com/mac/stable/arm64/Docker.dmg"
 export DOCKER_VOLUME_NAME="Docker"
