@@ -30,7 +30,7 @@ export PGENV_APP_URL="https://github.com/theory/pgenv"
 export PGENV_APP_PATH="$HOME/.cache/pgenv"
 
 export TANA_APP_NAME="Tana.app"
-export TANA_APP_URL="https://desktop-update.tana.inc/download/darwin"
+export TANA_APP_URL="https://tana.inc/download/thanks/mac"
 
 # Application Extensions
 export VIM_EXTENSION_ROOT="$HOME/.vim/bundle"
