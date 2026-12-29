@@ -437,6 +437,12 @@ defaults write net.sourceforge.cruisecontrol.CCMenu '
             name = Milestoner;
         },
                 {
+            feedName = "bkuhlmann/omni_loader";
+            feedType = cctray;
+            feedUrl = "https://circleci.com/gh/bkuhlmann/omni_loader.cc.xml";
+            name = "Omni Loader";
+        },
+                {
             feedName = "bkuhlmann/pennyworth";
             feedType = cctray;
             feedUrl = "https://circleci.com/gh/bkuhlmann/pennyworth.cc.xml";
