@@ -157,7 +157,6 @@ Installs link:https://www.apple.com/app-store[App Store] applications as managed
 * link:https://manytricks.com/keymou[Keymou]
 * link:https://www.apple.com/keynote[Keynote]
 * link:https://apps.apple.com/us/app/amazon-kindle/id302584613[Kindle]
-* link:http://limechat.net/mac[LimeChat]
 * link:https://marked2app.com[Marked 2]
 * link:http://getmedis.com[Medis]
 * link:https://www.markvapps.com/metadatics[Metadatics]
