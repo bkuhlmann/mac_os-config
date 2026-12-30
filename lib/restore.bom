@@ -181,6 +181,7 @@
 /Users/bkuhlmann/.cache/psql
 /Users/bkuhlmann/.cache/ruby
 /Users/bkuhlmann/.cache/zoxide
+/Users/bkuhlmann/.config/age
 /Users/bkuhlmann/.config/bash
 /Users/bkuhlmann/.config/bundler
 /Users/bkuhlmann/.config/duti
@@ -193,9 +194,11 @@
 /Users/bkuhlmann/.config/milestoner
 /Users/bkuhlmann/.config/pennyworth
 /Users/bkuhlmann/.config/pgcli
+/Users/bkuhlmann/.config/pi
 /Users/bkuhlmann/.config/pragmater
 /Users/bkuhlmann/.config/rubysmith
 /Users/bkuhlmann/.config/sublime_text_kit
+/Users/bkuhlmann/.config/vale
 /Users/bkuhlmann/.gem/credentials
 /Users/bkuhlmann/.gem/gem-private_key.pem
 /Users/bkuhlmann/.gem/gem-public_cert.pem
