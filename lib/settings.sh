@@ -26,9 +26,6 @@ export MOOM_APP_NAME="Moom.app"
 export MOOM_VOLUME_NAME="Moom"
 export MOOM_APP_URL="https://manytricks.com/download/moom"
 
-export PGENV_APP_URL="https://github.com/theory/pgenv"
-export PGENV_APP_PATH="$HOME/.cache/pgenv"
-
 export TANA_APP_NAME="Tana.app"
 export TANA_APP_URL="https://tana.inc/download/thanks/mac"
 
